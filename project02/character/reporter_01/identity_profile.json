@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "character_id": "REPORTER_01",
+  "specification_version": "2.0",
+  "project": "TRX Promotion v2.0",
+  "status": "canonical_identity_profile",
+  "identity_authority": {
+    "primary": "user_approved_master_character_reference_image",
+    "secondary": "user_approved_locked_attributes_in_character_modules",
+    "unknown_detail_policy": "mark_unknown_do_not_invent",
+    "generated_images_become_canonical_only_after_explicit_user_approval": true
+  },
+  "identity": {
+    "character_description": "young adult Malay woman",
+    "role": "professional lifestyle and technology reporter",
+    "personality": [
+      "professional",
+      "friendly",
+      "confident",
+      "approachable"
+    ]
+  },
+  "locked_attributes": {
+    "facial_identity": {
+      "value": "must_match_approved_master_reference_image",
+      "details_not_visible_or_verified": "unknown"
+    },
+    "skin": {
+      "tone": "natural warm skin tone as shown in approved reference",
+      "texture": "realistic",
+      "age_appearance": "preserve approved reference"
+    },
+    "hijab": {
+      "color": "beige/taupe",
+      "wrapping": "neatly and professionally wrapped; preserve approved reference",
+      "hair_coverage": "fully covered",
+      "folds_and_silhouette": "preserve approved reference"
+    },
+    "outfit": {
+      "blazer": "black professional blazer",
+      "inner_top": "black inner top",
+      "trousers": "beige trousers",
+      "fit_material_and_design": "preserve approved reference"
+    },
+    "body": {
+      "proportions": "natural human proportions; preserve approved reference",
+      "anatomy": "realistic and physically plausible"
+    }
+  },
+  "allowed_scene_variables": [
+    "pose",
+    "body_position",
+    "hand_gestures",
+    "interaction",
+    "facial_expression",
+    "gaze_direction",
+    "camera_angle",
+    "camera_viewpoint",
+    "framing",
+    "camera_distance",
+    "lighting",
+    "scene_composition",
+    "environmental_position",
+    "props"
+  ],
+  "prohibited_changes": [
+    "facial_identity",
+    "facial_proportions",
+    "skin_tone",
+    "age_appearance",
+    "hijab_color",
+    "hijab_wrapping",
+    "hijab_silhouette",
+    "outfit_design",
+    "outfit_colors",
+    "body_proportions",
+    "overall_recognizable_identity"
+  ],
+  "reference_assets": {
+    "master_reference": "../references/reporter_01/master_reference.png",
+    "face_reference": "../references/reporter_01/face_reference.png",
+    "character_turnaround": "../references/reporter_01/character_turnaround.png",
+    "asset_status": "paths_reserved; existence_and_approval_must_be_verified"
+  },
+  "modules": {
+    "master_prompt": "reporter_01_visual_prompt.md",
+    "facial_identity": "facial_identity.md",
+    "body_anatomy": "body_anatomy.md",
+    "outfit_identity": "outfit_identity.md",
+    "camera_perspectives": "camera_perspectives.md",
+    "expression_library": "expression_library.md",
+    "pose_library": "pose_library.md",
+    "lighting_library": "lighting_library.md",
+    "negative_prompt": "negative_prompt.md",
+    "consistency_validation": "consistency_validation.md"
+  }
+}
